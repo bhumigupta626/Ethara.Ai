@@ -3,7 +3,7 @@
 Ethara.AI is a premium, minimalist full-stack task management platform designed for high-performance teams. It features a sleek, Apple-inspired UI and robust role-based access control.
 
 ## 🚀 Live Demo
-**Frontend:** https://grateful-happiness-production-2c86.up.railway.app/
+**Frontend:** https://happiness-production-5ch5.up.railway.app/login 
 **Backend API:** https://etharaai-production-2127.up.railway.app/
 
 ## ✨ Features
