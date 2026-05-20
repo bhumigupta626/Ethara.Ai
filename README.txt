@@ -27,7 +27,6 @@ Ethara.AI is a premium, minimalist full-stack task management platform designed 
 - MongoDB Atlas account
 
 ### 1. Clone the repository
-git clone https://github.com/astikgupta/Ethara.ai.git
 cd Ethara.ai
 
 ### 2. Backend Setup
